@@ -1,0 +1,220 @@
+table,period,slug,name,n,with_pay,share_pay,ci_lo,ci_hi,ranges,single,share_range_of_pay,range_ci_lo,range_ci_hi,spread_n,median_spread_pct,median_ci_lo,median_ci_hi,p75_spread_pct,share_wide_50_pct,suppressed
+weekly_eu,2026-W45,eu-27,EU-27,15464,2699,17.5,16.9,18.1,1890,809,70.0,68.3,71.7,1889,37.5,35.3,37.9,60.5,39.5,no
+weekly_eu,2026-W46,eu-27,EU-27,14717,2597,17.6,17.0,18.3,1766,831,68.0,66.2,69.8,1765,42.9,38.5,46.7,66.7,46.1,no
+weekly_eu,2026-W47,eu-27,EU-27,13752,2179,15.8,15.2,16.5,1555,624,71.4,69.4,73.2,1550,37.6,37.5,41.7,64.3,39.6,no
+weekly_eu,2026-W48,eu-27,EU-27,12038,2117,17.6,16.9,18.3,1510,607,71.3,69.4,73.2,1506,46.7,42.9,50.0,66.7,48.0,no
+weekly_country,2026-W45,austria,Austria,262,125,47.7,41.7,53.7,30,95,24.0,17.4,32.2,30,48.2,35.1,66.6,68.3,46.7,no
+weekly_country,2026-W46,austria,Austria,324,137,42.3,37.0,47.7,26,111,19.0,13.3,26.4,26,58.6,50.0,68.3,75.1,65.4,no
+weekly_country,2026-W47,austria,Austria,258,108,41.9,36.0,48.0,20,88,18.5,12.3,26.9,20,54.4,34.9,70.8,74.5,60.0,no
+weekly_country,2026-W48,austria,Austria,187,90,48.1,41.1,55.3,22,68,24.4,16.7,34.2,22,55.0,42.9,66.8,67.9,54.5,no
+weekly_country,2026-W45,belgium,Belgium,410,80,19.5,16.0,23.6,48,32,60.0,49.0,70.0,48,36.4,33.3,51.4,68.0,39.6,no
+weekly_country,2026-W46,belgium,Belgium,358,50,14.0,10.8,17.9,31,19,62.0,48.2,74.1,30,50.8,34.2,66.5,66.7,56.7,no
+weekly_country,2026-W47,belgium,Belgium,317,49,15.5,11.9,19.8,34,15,69.4,55.5,80.5,34,58.2,37.5,74.8,85.8,55.9,no
+weekly_country,2026-W48,belgium,Belgium,376,55,14.6,11.4,18.6,38,17,69.1,56.0,79.7,37,50.0,34.8,66.7,66.8,51.4,no
+weekly_country,2026-W45,bulgaria,Bulgaria,249,27,10.8,7.6,15.3,,,,,,24,37.5,26.3,38.5,40.0,16.7,no
+weekly_country,2026-W46,bulgaria,Bulgaria,199,17,8.5,5.4,13.3,,,,,,,,,,,,no
+weekly_country,2026-W47,bulgaria,Bulgaria,182,22,12.1,8.1,17.6,,,,,,20,40.3,37.5,57.1,57.9,45.0,no
+weekly_country,2026-W48,bulgaria,Bulgaria,184,22,12.0,8.0,17.4,,,,,,,,,,,,no
+weekly_country,2026-W45,croatia,Croatia,64,7,10.9,5.4,20.9,,,,,,,,,,,,no
+weekly_country,2026-W46,croatia,Croatia,67,8,11.9,6.2,21.8,,,,,,,,,,,,no
+weekly_country,2026-W47,croatia,Croatia,72,6,8.3,3.9,17.0,,,,,,,,,,,,no
+weekly_country,2026-W48,croatia,Croatia,75,7,9.3,4.6,18.0,,,,,,,,,,,,no
+weekly_country,2026-W45,cyprus,Cyprus,71,7,9.9,4.9,19.0,,,,,,,,,,,,no
+weekly_country,2026-W46,cyprus,Cyprus,38,,,,,,,,,,,,,,,,yes
+weekly_country,2026-W47,cyprus,Cyprus,36,,,,,,,,,,,,,,,,yes
+weekly_country,2026-W48,cyprus,Cyprus,37,,,,,,,,,,,,,,,,yes
+weekly_country,2026-W45,czechia,Czechia,394,43,10.9,8.2,14.4,33,10,76.7,62.3,86.8,33,50.0,37.9,65.6,85.7,60.6,no
+weekly_country,2026-W46,czechia,Czechia,356,42,11.8,8.8,15.6,30,12,71.4,56.4,82.8,30,50.0,49.7,57.4,78.6,66.7,no
+weekly_country,2026-W47,czechia,Czechia,231,34,14.7,10.7,19.9,21,13,61.8,45.0,76.1,21,50.0,33.3,85.7,100.0,57.1,no
+weekly_country,2026-W48,czechia,Czechia,268,43,16.0,12.1,20.9,34,9,79.1,64.8,88.6,34,50.0,50.0,64.3,85.3,70.6,no
+weekly_country,2026-W45,denmark,Denmark,345,20,5.8,3.8,8.8,,,,,,,,,,,,no
+weekly_country,2026-W46,denmark,Denmark,324,11,3.4,1.9,6.0,,,,,,,,,,,,no
+weekly_country,2026-W47,denmark,Denmark,297,19,6.4,4.1,9.8,,,,,,,,,,,,no
+weekly_country,2026-W48,denmark,Denmark,259,19,7.3,4.7,11.2,,,,,,,,,,,,no
+weekly_country,2026-W45,estonia,Estonia,55,13,23.6,14.4,36.3,,,,,,,,,,,,no
+weekly_country,2026-W46,estonia,Estonia,61,15,24.6,15.5,36.7,,,,,,,,,,,,no
+weekly_country,2026-W47,estonia,Estonia,50,10,20.0,11.2,33.0,,,,,,,,,,,,no
+weekly_country,2026-W48,estonia,Estonia,52,8,15.4,8.0,27.5,,,,,,,,,,,,no
+weekly_country,2026-W45,finland,Finland,290,62,21.4,17.1,26.5,40,22,64.5,52.1,75.3,40,33.8,15.2,33.8,36.0,15.0,no
+weekly_country,2026-W46,finland,Finland,251,43,17.1,13.0,22.3,32,11,74.4,59.8,85.1,32,29.6,11.4,33.8,38.5,12.5,no
+weekly_country,2026-W47,finland,Finland,238,48,20.2,15.6,25.7,32,16,66.7,52.5,78.3,32,15.9,13.2,25.0,30.8,9.4,no
+weekly_country,2026-W48,finland,Finland,249,55,22.1,17.4,27.6,43,12,78.2,65.6,87.1,43,33.3,13.7,34.8,50.0,27.9,no
+weekly_country,2026-W45,france,France,2610,276,10.6,9.5,11.8,197,79,71.4,65.8,76.4,197,24.4,21.7,30.3,37.5,18.3,no
+weekly_country,2026-W46,france,France,2397,247,10.3,9.2,11.6,179,68,72.5,66.6,77.7,179,25.1,20.0,30.0,50.0,25.7,no
+weekly_country,2026-W47,france,France,2221,197,8.9,7.8,10.1,156,41,79.2,73.0,84.3,155,32.1,28.8,33.3,51.8,31.0,no
+weekly_country,2026-W48,france,France,2192,192,8.8,7.6,10.0,151,41,78.6,72.3,83.9,151,33.3,31.4,42.9,66.7,37.7,no
+weekly_country,2026-W45,germany,Germany,3234,400,12.4,11.3,13.5,264,136,66.0,61.2,70.5,264,35.8,33.3,43.0,66.9,41.3,no
+weekly_country,2026-W46,germany,Germany,2788,337,12.1,10.9,13.4,200,137,59.3,54.0,64.5,200,37.5,37.5,43.0,62.9,39.0,no
+weekly_country,2026-W47,germany,Germany,2695,236,8.8,7.7,9.9,144,92,61.0,54.7,67.0,143,49.9,42.9,57.9,70.8,49.0,no
+weekly_country,2026-W48,germany,Germany,2308,243,10.5,9.3,11.8,173,70,71.2,65.2,76.5,173,56.2,50.0,66.6,86.0,59.5,no
+weekly_country,2026-W45,greece,Greece,147,49,33.3,26.2,41.3,30,19,61.2,47.2,73.6,30,36.6,23.1,49.8,50.9,26.7,no
+weekly_country,2026-W46,greece,Greece,144,47,32.6,25.5,40.7,36,11,76.6,62.8,86.4,36,50.1,38.5,58.0,59.2,55.6,no
+weekly_country,2026-W47,greece,Greece,96,23,24.0,16.5,33.4,,,,,,,,,,,,no
+weekly_country,2026-W48,greece,Greece,121,40,33.1,25.3,41.8,27,13,67.5,52.0,79.9,27,58.1,50.0,66.7,66.7,70.4,no
+weekly_country,2026-W45,hungary,Hungary,318,29,9.1,6.4,12.8,,,,,,21,50.0,40.0,66.5,66.6,57.1,no
+weekly_country,2026-W46,hungary,Hungary,308,31,10.1,7.2,13.9,27,4,87.1,71.1,94.9,27,66.5,50.0,85.7,85.7,74.1,no
+weekly_country,2026-W47,hungary,Hungary,239,26,10.9,7.5,15.5,,,,,,22,50.0,33.3,61.2,61.2,59.1,no
+weekly_country,2026-W48,hungary,Hungary,264,17,6.4,4.1,10.1,,,,,,,,,,,,no
+weekly_country,2026-W45,ireland,Ireland,1209,286,23.7,21.3,26.1,222,64,77.6,72.4,82.1,222,50.0,43.0,50.0,63.9,54.1,no
+weekly_country,2026-W46,ireland,Ireland,1010,251,24.9,22.3,27.6,182,69,72.5,66.7,77.7,182,50.0,46.7,50.0,66.6,52.2,no
+weekly_country,2026-W47,ireland,Ireland,972,260,26.7,24.1,29.6,209,51,80.4,75.1,84.8,208,44.4,42.9,50.0,66.7,46.6,no
+weekly_country,2026-W48,ireland,Ireland,779,167,21.4,18.7,24.5,113,54,67.7,60.2,74.3,113,50.1,50.0,58.1,66.7,64.6,no
+weekly_country,2026-W45,italy,Italy,846,364,43.0,39.7,46.4,252,112,69.2,64.3,73.8,251,37.5,33.3,38.9,60.3,35.5,no
+weekly_country,2026-W46,italy,Italy,1017,546,53.7,50.6,56.7,406,140,74.4,70.5,77.8,406,45.8,37.5,50.0,104.6,47.5,no
+weekly_country,2026-W47,italy,Italy,1067,376,35.2,32.4,38.2,288,88,76.6,72.1,80.6,288,29.0,25.0,31.4,50.1,27.8,no
+weekly_country,2026-W48,italy,Italy,734,343,46.7,43.1,50.3,247,96,72.0,67.0,76.5,247,33.8,31.8,37.5,50.1,32.4,no
+weekly_country,2026-W45,latvia,Latvia,51,28,54.9,41.4,67.7,,,,,,,,,,,,no
+weekly_country,2026-W46,latvia,Latvia,53,33,62.3,48.8,74.1,14,19,42.4,27.2,59.2,,,,,,,no
+weekly_country,2026-W47,latvia,Latvia,19,,,,,,,,,,,,,,,,yes
+weekly_country,2026-W48,latvia,Latvia,38,,,,,,,,,,,,,,,,yes
+weekly_country,2026-W45,lithuania,Lithuania,73,49,67.1,55.7,76.8,41,8,83.7,71.0,91.5,41,50.0,35.3,50.2,66.4,48.8,no
+weekly_country,2026-W46,lithuania,Lithuania,107,82,76.6,67.8,83.6,58,24,70.7,60.1,79.5,58,38.5,33.3,42.9,50.0,27.6,no
+weekly_country,2026-W47,lithuania,Lithuania,68,49,72.1,60.4,81.3,43,6,87.8,75.8,94.3,43,33.3,30.4,38.7,49.3,18.6,no
+weekly_country,2026-W48,lithuania,Lithuania,62,39,62.9,50.5,73.8,27,12,69.2,53.6,81.4,27,33.3,30.9,36.8,46.6,14.8,no
+weekly_country,2026-W45,luxembourg,Luxembourg,84,9,10.7,5.7,19.1,,,,,,,,,,,,no
+weekly_country,2026-W46,luxembourg,Luxembourg,71,7,9.9,4.9,19.0,,,,,,,,,,,,no
+weekly_country,2026-W47,luxembourg,Luxembourg,82,8,9.8,5.0,18.1,,,,,,,,,,,,no
+weekly_country,2026-W48,luxembourg,Luxembourg,84,7,8.3,4.1,16.2,,,,,,,,,,,,no
+weekly_country,2026-W45,malta,Malta,69,24,34.8,24.6,46.6,,,,,,,,,,,,no
+weekly_country,2026-W46,malta,Malta,45,,,,,,,,,,,,,,,,yes
+weekly_country,2026-W47,malta,Malta,53,11,20.8,12.0,33.5,,,,,,,,,,,,no
+weekly_country,2026-W48,malta,Malta,58,3,5.2,1.8,14.1,,,,,,,,,,,,no
+weekly_country,2026-W45,netherlands,Netherlands,1615,332,20.6,18.7,22.6,234,98,70.5,65.4,75.1,234,33.3,33.3,37.9,51.5,34.2,no
+weekly_country,2026-W46,netherlands,Netherlands,1254,242,19.3,17.2,21.6,158,84,65.3,59.1,71.0,158,40.0,33.3,42.9,56.9,38.0,no
+weekly_country,2026-W47,netherlands,Netherlands,1275,220,17.3,15.3,19.4,149,71,67.7,61.3,73.6,148,39.0,37.5,43.2,62.8,37.2,no
+weekly_country,2026-W48,netherlands,Netherlands,1014,224,22.1,19.6,24.7,156,68,69.6,63.3,75.3,156,42.9,40.0,50.0,66.5,44.2,no
+weekly_country,2026-W45,poland,Poland,1238,252,20.4,18.2,22.7,218,34,86.5,81.7,90.2,218,53.0,50.0,61.7,85.7,60.6,no
+weekly_country,2026-W46,poland,Poland,927,218,23.5,20.9,26.4,189,29,86.7,81.5,90.6,189,50.0,46.7,56.2,85.7,55.6,no
+weekly_country,2026-W47,poland,Poland,1105,246,22.3,19.9,24.8,220,26,89.4,85.0,92.7,220,49.8,37.6,50.0,66.8,47.7,no
+weekly_country,2026-W48,poland,Poland,900,210,23.3,20.7,26.2,192,18,91.4,86.9,94.5,192,62.8,51.6,66.8,89.3,66.7,no
+weekly_country,2026-W45,portugal,Portugal,507,62,12.2,9.7,15.4,57,5,91.9,82.5,96.5,57,37.5,33.3,50.0,58.2,42.1,no
+weekly_country,2026-W46,portugal,Portugal,525,46,8.8,6.6,11.5,34,12,73.9,59.7,84.4,34,50.0,27.8,58.2,60.5,52.9,no
+weekly_country,2026-W47,portugal,Portugal,425,41,9.6,7.2,12.8,34,7,82.9,68.7,91.5,34,35.3,33.3,42.9,56.2,29.4,no
+weekly_country,2026-W48,portugal,Portugal,382,48,12.6,9.6,16.3,40,8,83.3,70.4,91.3,40,39.1,35.3,50.0,58.2,47.5,no
+weekly_country,2026-W45,romania,Romania,394,38,9.6,7.1,13.0,31,7,81.6,66.6,90.8,31,38.5,35.1,49.2,50.0,29.0,no
+weekly_country,2026-W46,romania,Romania,400,36,9.0,6.6,12.2,25,11,69.4,53.1,82.0,25,38.5,35.3,50.0,50.0,48.0,no
+weekly_country,2026-W47,romania,Romania,337,29,8.6,6.1,12.1,,,,,,23,40.0,25.0,62.3,64.0,34.8,no
+weekly_country,2026-W48,romania,Romania,369,27,7.3,5.1,10.4,,,,,,,,,,,,no
+weekly_country,2026-W45,slovakia,Slovakia,114,79,69.3,60.3,77.0,27,52,34.2,24.7,45.2,27,37.5,23.5,50.0,50.0,33.3,no
+weekly_country,2026-W46,slovakia,Slovakia,104,71,68.3,58.8,76.4,24,47,33.8,23.9,45.4,24,50.0,38.5,53.1,59.7,58.3,no
+weekly_country,2026-W47,slovakia,Slovakia,43,,,,,,,,,,,,,,,,yes
+weekly_country,2026-W48,slovakia,Slovakia,62,37,59.7,47.3,71.0,14,23,37.8,24.1,53.9,,,,,,,no
+weekly_country,2026-W45,slovenia,Slovenia,58,33,56.9,44.1,68.8,31,2,93.9,80.4,98.3,31,70.9,50.0,85.7,85.7,77.4,no
+weekly_country,2026-W46,slovenia,Slovenia,78,44,56.4,45.4,66.9,39,5,88.6,76.0,95.0,39,50.0,50.0,70.9,85.7,84.6,no
+weekly_country,2026-W47,slovenia,Slovenia,52,30,57.7,44.2,70.1,27,3,90.0,74.4,96.5,27,50.0,50.0,50.0,69.2,81.5,no
+weekly_country,2026-W48,slovenia,Slovenia,55,21,38.2,26.5,51.4,,,,,,21,50.0,50.0,52.6,52.6,76.2,no
+weekly_country,2026-W45,spain,Spain,1702,184,10.8,9.4,12.4,156,28,84.8,78.9,89.3,156,50.0,37.9,52.6,66.7,51.3,no
+weekly_country,2026-W46,spain,Spain,1659,176,10.6,9.2,12.2,133,43,75.6,68.7,81.3,133,50.0,49.9,57.1,66.7,57.9,no
+weekly_country,2026-W47,spain,Spain,1631,197,12.1,10.6,13.7,136,61,69.0,62.3,75.1,135,50.2,49.5,58.2,85.5,57.8,no
+weekly_country,2026-W48,spain,Spain,1501,281,18.7,16.8,20.8,195,86,69.4,63.8,74.5,192,50.0,46.7,50.1,63.3,52.6,no
+weekly_country,2026-W45,sweden,Sweden,398,37,9.3,6.8,12.6,32,5,86.5,72.0,94.1,32,34.2,24.4,44.8,50.0,31.2,no
+weekly_country,2026-W46,sweden,Sweden,956,43,4.5,3.4,6.0,35,8,81.4,67.4,90.3,35,20.7,20.7,38.5,38.5,17.1,no
+weekly_country,2026-W47,sweden,Sweden,680,21,3.1,2.0,4.7,,,,,,,,,,,,no
+weekly_country,2026-W48,sweden,Sweden,456,27,5.9,4.1,8.5,,,,,,24,34.1,31.2,50.0,58.2,33.3,no
+four_weeks_eu,2026-W45 to 2026-W48,eu-27,EU-27,55971,9592,17.1,16.8,17.5,6721,2871,70.1,69.1,71.0,6710,40.0,37.9,42.1,66.5,43.2,no
+four_weeks_country,2026-W45 to 2026-W48,austria,Austria,1031,460,44.6,41.6,47.7,98,362,21.3,17.8,25.3,98,57.2,46.5,60.0,70.8,56.1,no
+four_weeks_country,2026-W45 to 2026-W48,belgium,Belgium,1461,234,16.0,14.2,18.0,151,83,64.5,58.2,70.4,149,47.2,37.5,60.1,72.7,49.7,no
+four_weeks_country,2026-W45 to 2026-W48,bulgaria,Bulgaria,814,88,10.8,8.9,13.1,78,10,88.6,80.3,93.7,78,37.5,37.5,38.5,49.4,24.4,no
+four_weeks_country,2026-W45 to 2026-W48,croatia,Croatia,278,28,10.1,7.1,14.2,,,,,,24,38.5,37.9,50.0,50.0,33.3,no
+four_weeks_country,2026-W45 to 2026-W48,cyprus,Cyprus,182,17,9.3,5.9,14.4,,,,,,,,,,,,no
+four_weeks_country,2026-W45 to 2026-W48,czechia,Czechia,1249,162,13.0,11.2,14.9,118,44,72.8,65.5,79.1,118,50.0,50.0,50.0,85.7,64.4,no
+four_weeks_country,2026-W45 to 2026-W48,denmark,Denmark,1225,69,5.6,4.5,7.1,61,8,88.4,78.8,94.0,61,35.3,22.4,37.5,50.0,27.9,no
+four_weeks_country,2026-W45 to 2026-W48,estonia,Estonia,218,46,21.1,16.2,27.0,39,7,84.8,71.8,92.4,39,25.0,19.4,37.9,38.5,15.4,no
+four_weeks_country,2026-W45 to 2026-W48,finland,Finland,1028,208,20.2,17.9,22.8,147,61,70.7,64.2,76.4,147,22.2,16.7,33.3,38.5,17.0,no
+four_weeks_country,2026-W45 to 2026-W48,france,France,9420,912,9.7,9.1,10.3,683,229,74.9,72.0,77.6,682,29.2,25.5,31.4,50.0,27.4,no
+four_weeks_country,2026-W45 to 2026-W48,germany,Germany,11025,1216,11.0,10.5,11.6,781,435,64.2,61.5,66.9,780,43.0,37.5,49.9,71.0,46.2,no
+four_weeks_country,2026-W45 to 2026-W48,greece,Greece,508,159,31.3,27.4,35.5,110,49,69.2,61.6,75.8,110,50.0,38.5,51.2,58.1,50.9,no
+four_weeks_country,2026-W45 to 2026-W48,hungary,Hungary,1129,103,9.1,7.6,10.9,84,19,81.6,73.0,87.9,84,50.0,50.0,61.2,66.7,61.9,no
+four_weeks_country,2026-W45 to 2026-W48,ireland,Ireland,3970,964,24.3,23.0,25.6,726,238,75.3,72.5,77.9,725,50.0,49.9,50.0,66.6,53.1,no
+four_weeks_country,2026-W45 to 2026-W48,italy,Italy,3664,1629,44.5,42.9,46.1,1193,436,73.2,71.0,75.3,1192,34.6,33.3,37.5,60.5,37.1,no
+four_weeks_country,2026-W45 to 2026-W48,latvia,Latvia,161,81,50.3,42.7,57.9,33,48,40.7,30.7,51.6,33,38.5,33.3,44.4,50.0,30.3,no
+four_weeks_country,2026-W45 to 2026-W48,lithuania,Lithuania,310,219,70.6,65.3,75.4,169,50,77.2,71.2,82.2,169,36.4,33.3,38.7,50.0,28.4,no
+four_weeks_country,2026-W45 to 2026-W48,luxembourg,Luxembourg,321,31,9.7,6.9,13.4,23,8,74.2,56.8,86.3,23,37.9,25.0,50.0,50.0,39.1,no
+four_weeks_country,2026-W45 to 2026-W48,malta,Malta,225,50,22.2,17.3,28.1,41,9,82.0,69.2,90.2,41,44.4,38.5,66.7,71.8,48.8,no
+four_weeks_country,2026-W45 to 2026-W48,netherlands,Netherlands,5158,1018,19.7,18.7,20.8,697,321,68.5,65.5,71.2,696,39.0,37.5,41.7,58.3,37.9,no
+four_weeks_country,2026-W45 to 2026-W48,poland,Poland,4170,926,22.2,21.0,23.5,819,107,88.4,86.2,90.3,819,50.0,50.0,57.1,85.7,57.4,no
+four_weeks_country,2026-W45 to 2026-W48,portugal,Portugal,1839,197,10.7,9.4,12.2,165,32,83.8,78.0,88.3,165,37.4,35.3,50.0,58.2,43.0,no
+four_weeks_country,2026-W45 to 2026-W48,romania,Romania,1500,130,8.7,7.3,10.2,98,32,75.4,67.3,82.0,98,42.9,38.5,49.8,50.0,39.8,no
+four_weeks_country,2026-W45 to 2026-W48,slovakia,Slovakia,323,214,66.3,60.9,71.2,76,138,35.5,29.4,42.1,76,49.9,38.5,50.0,70.2,50.0,no
+four_weeks_country,2026-W45 to 2026-W48,slovenia,Slovenia,243,128,52.7,46.4,58.9,118,10,92.2,86.2,95.7,118,50.0,50.0,52.6,85.7,80.5,no
+four_weeks_country,2026-W45 to 2026-W48,spain,Spain,6493,838,12.9,12.1,13.7,620,218,74.0,70.9,76.8,616,50.0,50.0,50.1,66.7,54.5,no
+four_weeks_country,2026-W45 to 2026-W48,sweden,Sweden,2490,128,5.1,4.3,6.1,105,23,82.0,74.5,87.7,105,32.6,25.0,34.9,50.0,25.7,no
+four_weeks_role,2026-W45 to 2026-W48,sales,Sales,5857,1228,21.0,19.9,22.0,910,318,74.1,71.6,76.5,910,37.5,36.7,43.0,66.7,42.9,no
+four_weeks_role,2026-W45 to 2026-W48,finance,Finance and Accounting,3311,470,14.2,13.0,15.4,286,184,60.9,56.4,65.2,286,37.5,36.2,42.9,56.2,37.1,no
+four_weeks_role,2026-W45 to 2026-W48,software-engineer,Software Engineer,3167,545,17.2,15.9,18.6,468,77,85.9,82.7,88.5,468,50.0,49.3,50.0,62.5,54.5,no
+four_weeks_role,2026-W45 to 2026-W48,internship,Internship,3012,415,13.8,12.6,15.1,85,330,20.5,16.9,24.6,85,33.3,19.9,40.0,58.7,36.5,no
+four_weeks_role,2026-W45 to 2026-W48,operations,Operations and Supply Chain,2414,445,18.4,16.9,20.0,331,114,74.4,70.1,78.2,331,37.5,37.5,49.8,61.3,42.6,no
+four_weeks_role,2026-W45 to 2026-W48,technician,Technician and Trades,2138,398,18.6,17.0,20.3,231,167,58.0,53.1,62.8,231,33.3,27.8,39.3,57.9,35.9,no
+four_weeks_role,2026-W45 to 2026-W48,marketing,Marketing,1981,298,15.0,13.5,16.7,244,54,81.9,77.1,85.8,244,35.1,29.6,37.5,54.1,29.5,no
+four_weeks_role,2026-W45 to 2026-W48,retail,Retail and Hospitality,1549,389,25.1,23.0,27.3,240,149,61.7,56.8,66.4,239,25.0,23.1,25.0,33.8,8.4,no
+four_weeks_role,2026-W45 to 2026-W48,customer-support,Customer Support,1491,264,17.7,15.9,19.7,185,79,70.1,64.3,75.3,185,37.0,33.3,39.3,50.0,34.1,no
+four_weeks_role,2026-W45 to 2026-W48,project-manager,Project Manager,1472,262,17.8,15.9,19.8,186,76,71.0,65.2,76.2,186,49.9,37.5,50.0,64.8,48.4,no
+four_weeks_role,2026-W45 to 2026-W48,consultant,Consultant,1411,201,14.2,12.5,16.2,145,56,72.1,65.6,77.9,145,37.9,29.0,37.9,50.0,33.8,no
+four_weeks_role,2026-W45 to 2026-W48,healthcare,Healthcare,1201,362,30.1,27.6,32.8,311,51,85.9,81.9,89.1,311,50.0,46.7,50.0,66.7,53.1,no
+four_weeks_role,2026-W45 to 2026-W48,hr,HR and Recruiting,1158,197,17.0,15.0,19.3,124,73,62.9,56.0,69.4,124,48.4,37.5,56.2,61.3,49.2,no
+four_weeks_role,2026-W45 to 2026-W48,product-manager,Product Manager,1125,123,10.9,9.2,12.9,106,17,86.2,79.0,91.2,106,49.8,34.9,50.0,59.5,44.3,no
+four_weeks_role,2026-W45 to 2026-W48,legal,Legal and Compliance,1111,186,16.7,14.7,19.1,149,37,80.1,73.8,85.2,149,37.5,35.3,49.8,64.3,40.3,no
+four_weeks_role,2026-W45 to 2026-W48,entry-level,Entry Level,1068,161,15.1,13.1,17.3,90,71,55.9,48.2,63.3,90,50.0,34.4,66.7,91.7,52.2,no
+four_weeks_role,2026-W45 to 2026-W48,devops-engineer,DevOps Engineer,1057,178,16.8,14.7,19.2,146,32,82.0,75.7,87.0,141,38.5,33.3,50.0,66.4,43.3,no
+four_weeks_role,2026-W45 to 2026-W48,mechanical-engineer,Mechanical Engineer,913,181,19.8,17.4,22.5,140,41,77.3,70.7,82.8,140,52.5,50.0,60.5,72.2,67.1,no
+four_weeks_role,2026-W45 to 2026-W48,ai-engineer,AI Engineer,668,107,16.0,13.4,19.0,94,13,87.9,80.3,92.8,94,50.0,50.0,50.0,64.5,71.3,no
+four_weeks_role,2026-W45 to 2026-W48,data-analyst,Data Analyst,662,128,19.3,16.5,22.5,94,34,73.4,65.2,80.3,94,34.8,34.8,38.5,59.9,36.2,no
+four_weeks_role,2026-W45 to 2026-W48,research,Research and Science,632,160,25.3,22.1,28.8,126,34,78.8,71.8,84.4,126,44.4,42.9,50.0,66.7,43.7,no
+four_weeks_role,2026-W45 to 2026-W48,security-engineer,Security Engineer,587,85,14.5,11.9,17.6,64,21,75.3,65.2,83.2,64,43.6,35.3,50.0,51.6,42.2,no
+four_weeks_role,2026-W45 to 2026-W48,designer,Designer,496,61,12.3,9.7,15.5,38,23,62.3,49.7,73.4,38,33.3,30.2,63.3,66.7,42.1,no
+four_weeks_role,2026-W45 to 2026-W48,warehouse,Warehouse,471,81,17.2,14.1,20.9,38,43,46.9,36.4,57.7,38,44.9,34.6,66.5,119.7,39.5,no
+four_weeks_role,2026-W45 to 2026-W48,administrative,Administrative,456,47,10.3,7.8,13.4,32,15,68.1,53.8,79.6,31,37.9,31.4,50.0,63.0,35.5,no
+four_weeks_role,2026-W45 to 2026-W48,qa-engineer,QA and Test Engineer,414,66,15.9,12.7,19.8,56,10,84.8,74.3,91.6,56,51.7,50.0,80.8,85.7,73.2,no
+four_weeks_role,2026-W45 to 2026-W48,manufacturing,Manufacturing and Production,381,65,17.1,13.6,21.2,37,28,56.9,44.8,68.2,37,50.1,50.0,60.5,62.5,70.3,no
+four_weeks_role,2026-W45 to 2026-W48,full-stack-developer,Full Stack Developer,372,46,12.4,9.4,16.1,40,6,87.0,74.3,93.9,40,43.3,25.2,50.0,53.0,37.5,no
+four_weeks_role,2026-W45 to 2026-W48,data-engineer,Data Engineer,346,46,13.3,10.1,17.3,38,8,82.6,69.3,90.9,38,40.0,28.8,61.2,66.8,42.1,no
+four_weeks_role,2026-W45 to 2026-W48,engineering-manager,Engineering Manager,291,45,15.5,11.8,20.1,41,4,91.1,79.3,96.5,41,37.5,29.4,58.2,66.2,46.3,no
+four_weeks_role,2026-W45 to 2026-W48,data-scientist,Data Scientist,264,50,18.9,14.7,24.1,39,11,78.0,64.8,87.2,39,38.5,33.3,66.4,70.7,46.2,no
+four_weeks_role,2026-W45 to 2026-W48,backend-developer,Backend Developer,259,31,12.0,8.6,16.5,31,0,100.0,89.0,100.0,31,49.3,41.4,50.0,50.0,45.2,no
+four_weeks_role,2026-W45 to 2026-W48,electrical-engineer,Electrical Engineer,227,49,21.6,16.7,27.4,35,14,71.4,57.6,82.2,33,50.0,37.5,52.5,56.2,51.5,no
+four_weeks_role,2026-W45 to 2026-W48,machine-learning-engineer,Machine Learning Engineer,200,47,23.5,18.2,29.8,44,3,93.6,82.8,97.8,44,100.0,50.0,100.0,100.0,65.9,no
+four_weeks_role,2026-W45 to 2026-W48,teacher,Teaching and Education,196,3,1.5,0.5,4.4,,,,,,,,,,,,no
+four_weeks_role,2026-W45 to 2026-W48,construction,Construction,181,15,8.3,5.1,13.2,,,,,,,,,,,,no
+four_weeks_role,2026-W45 to 2026-W48,nurse,Nursing,180,38,21.1,15.8,27.6,26,12,68.4,52.5,80.9,26,44.6,37.6,47.5,49.9,23.1,no
+four_weeks_role,2026-W45 to 2026-W48,java-developer,Java Developer,176,33,18.8,13.7,25.2,29,4,87.9,72.7,95.2,29,58.1,33.3,58.2,58.2,65.5,no
+four_weeks_role,2026-W45 to 2026-W48,driver,Driver,130,10,7.7,4.2,13.6,,,,,,,,,,,,no
+four_weeks_role,2026-W45 to 2026-W48,frontend-developer,Frontend Developer,110,7,6.4,3.1,12.6,,,,,,,,,,,,no
+four_weeks_role,2026-W45 to 2026-W48,social-care,Care and Social Work,85,,,,,,,,,,,,,,,,yes
+four_weeks_role,2026-W45 to 2026-W48,python-developer,Python Developer,67,,,,,,,,,,,,,,,,yes
+four_weeks_role,2026-W45 to 2026-W48,cleaning,Cleaning and Housekeeping,35,,,,,,,,,,,,,,,,yes
+four_weeks_role,2026-W45 to 2026-W48,civil-engineer,Civil Engineer,24,,,,,,,,,,,,,,,,yes
+four_weeks_language,2026-W45 to 2026-W48,en,English,36608,6438,17.6,17.2,18.0,4920,1518,76.4,75.4,77.4,4909,44.4,42.9,46.7,66.4,46.3,no
+four_weeks_language,2026-W45 to 2026-W48,fr,French,6206,585,9.4,8.7,10.2,392,193,67.0,63.1,70.7,392,21.3,20.0,23.1,33.7,18.6,no
+four_weeks_language,2026-W45 to 2026-W48,de,German,5674,872,15.4,14.5,16.3,286,586,32.8,29.8,36.0,286,49.9,42.4,50.1,70.8,48.6,no
+four_weeks_language,2026-W45 to 2026-W48,es,Spanish,1482,124,8.4,7.1,9.9,72,52,58.1,49.3,66.4,72,42.1,32.9,49.1,66.7,37.5,no
+four_weeks_language,2026-W45 to 2026-W48,it,Italian,1308,681,52.1,49.4,54.8,486,195,71.4,67.9,74.6,486,33.3,30.6,33.3,55.9,28.2,no
+four_weeks_language,2026-W45 to 2026-W48,nl,Dutch,1174,398,33.9,31.2,36.7,174,224,43.7,38.9,48.6,174,33.3,32.3,33.3,43.2,21.8,no
+four_weeks_language,2026-W45 to 2026-W48,sv,Swedish,957,22,2.3,1.5,3.5,,,,,,21,20.7,20.5,20.7,20.7,9.5,no
+four_weeks_language,2026-W45 to 2026-W48,pl,Polish,548,132,24.1,20.7,27.8,127,5,96.2,91.4,98.4,127,91.6,74.0,96.3,99.8,74.0,no
+four_weeks_language,2026-W45 to 2026-W48,fi,Finnish,438,121,27.6,23.6,32.0,92,29,76.0,67.7,82.8,92,13.2,13.2,15.2,33.8,3.3,no
+four_weeks_language,2026-W45 to 2026-W48,pt,Portuguese,340,9,2.6,1.4,5.0,,,,,,,,,,,,no
+four_weeks_language,2026-W45 to 2026-W48,da,Danish,337,8,2.4,1.2,4.6,,,,,,,,,,,,no
+four_weeks_language,2026-W45 to 2026-W48,und,Too little text to tell,273,0,0.0,0.0,1.4,,,,,,,,,,,,no
+four_weeks_language,2026-W45 to 2026-W48,cs,Czech,175,26,14.9,10.3,20.9,,,,,,,,,,,,no
+four_weeks_language,2026-W45 to 2026-W48,hu,Hungarian,100,20,20.0,13.3,28.9,,,,,,,,,,,,no
+four_weeks_language,2026-W45 to 2026-W48,sl,Slovenian,89,,,,,,,,,,,,,,,,yes
+four_weeks_language,2026-W45 to 2026-W48,ro,Romanian,55,,,,,,,,,,,,,,,,yes
+four_weeks_language,2026-W45 to 2026-W48,bg,Bulgarian,53,,,,,,,,,,,,,,,,yes
+four_weeks_language,2026-W45 to 2026-W48,el,Greek,38,,,,,,,,,,,,,,,,yes
+four_weeks_language,2026-W45 to 2026-W48,lt,Lithuanian,33,,,,,,,,,,,,,,,,yes
+four_weeks_language,2026-W45 to 2026-W48,hr,Croatian,26,,,,,,,,,,,,,,,,yes
+four_weeks_language,2026-W45 to 2026-W48,lv,Latvian,20,,,,,,,,,,,,,,,,yes
+four_weeks_language,2026-W45 to 2026-W48,sk,Slovak,17,,,,,,,,,,,,,,,,yes
+four_weeks_language,2026-W45 to 2026-W48,et,Estonian,16,,,,,,,,,,,,,,,,yes
+four_weeks_language,2026-W45 to 2026-W48,ca,Catalan (not an official EU language),3,,,,,,,,,,,,,,,,yes
+four_weeks_language,2026-W45 to 2026-W48,mt,Maltese,1,,,,,,,,,,,,,,,,yes
+four_weeks_language,2026-W45 to 2026-W48,ga,Irish,0,,,,,,,,,,,,,,,,yes
+open_now,2026-W49,eu-27,Open EU-27 employer-board ads now,48776,7756,15.9,15.6,16.2,5126,2630,66.1,65.0,67.1,5122,37.5,37.5,37.5,58.3,38.0,no
+before_after_same-employers_before,2026-11-02 to 2026-11-18,spain,Spain,3190,325,10.2,9.2,11.3,272,53,83.7,79.3,87.3,271,50.0,47.7,54.4,66.7,53.9,no
+before_after_same-employers_after,2026-11-19 to 2026-11-29,spain,Spain,2296,395,17.2,15.7,18.8,267,128,67.6,62.8,72.0,267,50.1,50.0,50.2,66.8,57.7,no
+before_after_same-employers_panel_before,2026-11-02 to 2026-11-18,spain,Spain,3748,398,10.6,9.7,11.6,318,80,79.9,75.7,83.5,317,50.0,47.7,50.0,66.7,51.7,no
+before_after_same-employers_panel_after,2026-11-19 to 2026-11-29,spain,Spain,2745,440,16.0,14.7,17.4,302,138,68.6,64.2,72.8,299,50.1,50.0,50.2,71.3,57.5,no
+before_after_survivor-matched_before,2026-10-18 to 2026-10-31,greece,Greece,125,25,20.0,13.9,27.9,,,,,,23,45.6,33.4,58.1,58.1,43.5,no
+before_after_survivor-matched_after,2026-11-01 to 2026-11-14,greece,Greece,174,55,31.6,25.2,38.9,42,13,76.4,63.7,85.6,42,47.1,38.5,50.1,51.1,38.1,no
+before_after_survivor-matched_same_before,2026-10-18 to 2026-10-31,greece,Greece,86,17,19.8,12.7,29.4,,,,,,,,,,,,no
+before_after_survivor-matched_same_after,2026-11-01 to 2026-11-14,greece,Greece,109,38,34.9,26.6,44.2,27,11,71.1,55.2,83.0,27,49.7,38.5,50.1,58.1,37.0,no

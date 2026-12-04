@@ -1,0 +1,40 @@
+name: Weekly EU Pay Transparency Data Update
+
+on:
+  schedule:
+    - cron: "0 7 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: weekly-eu-pay-transparency-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Refresh EU Pay Transparency dataset
+        run: python3 scripts/update.py
+
+      - name: Commit and push if changed
+        run: |
+          if [ -n "$(git status --porcelain data/ charts/ README.md)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/ charts/ README.md
+            git commit -m "Update EU Pay Transparency dataset ($(date -u +%Y-%m-%d))"
+            git push
+          else
+            echo "No dataset changes detected."
+          fi

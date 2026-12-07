@@ -172,10 +172,10 @@ def render_before_after_section(before_after: list[dict[str, Any]]) -> list[str]
             )
             lines.append("")
             lines.append(
-                "Employer-level spot checks confirmed real compliance changes rather than a parser or mix artefact "
-                "(for example, across the pre- and post-decree windows: **BBVA** moved from 0 of 11 ads stating pay "
-                "to 15 of 17; **Thales** moved from 0 of 9 to 11 of 17 using \"Initial Gross Annual Base Salary\"; "
-                "and **ABB** moved from 1 of 41 to 10 of 18)."
+                "Employer-level spot checks in the initial 10-day post-decree window (2 to 18 Nov vs 19 to 29 Nov 2026) "
+                "confirmed real compliance changes rather than a parser or mix artefact "
+                "(**BBVA** moved from 0 of 11 ads stating pay to 15 of 17; **Thales** moved from 0 of 9 to 11 of 17 "
+                "using \"Initial Gross Annual Base Salary\"; and **ABB** moved from 1 of 41 to 10 of 18)."
             )
             lines.append("")
             lines.append("| Cohort | Window | New ads | State pay (95% CI) | Ranges (% of pay ads) | Median range width |")
@@ -331,8 +331,8 @@ def render_readme(data: dict[str, Any]) -> str:
             f"Royal Decree-law 39/2026, pay disclosure jumped **+{float(sp_diff.get('pp') or 0):.1f} points** "
             f"(from **{fmt_pct(sp_before.get('share_pay'))}** to **{fmt_pct(sp_after.get('share_pay'))}**, "
             f"95% interval +{float(sp_diff.get('lo') or 0):.1f} to +{float(sp_diff.get('hi') or 0):.1f}), "
-            f"backed by visible employer-level switches (BBVA: 0 of 11 to 15 of 17; Thales: 0 of 9 to 11 of 17; "
-            f"ABB: 1 of 41 to 10 of 18)."
+            f"backed by visible employer-level switches in our 19 to 29 Nov spot check "
+            f"(BBVA: 0 of 11 to 15 of 17; Thales: 0 of 9 to 11 of 17; ABB: 1 of 41 to 10 of 18)."
         )
 
     lines.append(

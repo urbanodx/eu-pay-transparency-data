@@ -4,21 +4,21 @@ A weekly-updated open dataset (CC BY 4.0) measuring pay disclosure in new EU-27 
 
 ## Headline Snapshot
 
-- **Reporting period (4-week rolling pool):** `2026-W46 to 2026-W49` (build `2026-W50`, refreshed `2026-12-07T05:00:00Z`)
-- **New EU-27 employer-board ads (P1 fixed panel):** **53,323** across **2,667** employers
-- **Ads stating pay:** **17.3% (17.0 to 17.6)** (9,228 ads)
-- **Ranges (% of ads stating pay):** **70.3%** (median range width: **42.0%** from bottom to top)
-- **Member states with national rule in force:** **8 of 27** (legal status checked 4 Dec 2026)
+- **Reporting period (4-week rolling pool):** `2026-W47 to 2026-W50` (build `2026-W51`, refreshed `2026-12-14T05:00:00Z`)
+- **New EU-27 employer-board ads (P1 fixed panel):** **49,893** across **2,657** employers
+- **Ads stating pay:** **17.4% (17.1 to 17.7)** (8,673 ads)
+- **Ranges (% of ads stating pay):** **71.0%** (median range width: **39.0%** from bottom to top)
+- **Member states with national rule in force:** **8 of 27** (legal status checked 13 Dec 2026)
 - **Frozen parser:** PTD parser v1 (frozen 4 Dec 2026, SHA `99145271cc4bff86`, reads all 24 official EU languages)
 - **Live interactive tracker & country charts:** [https://jobsdato.com/data/eu-pay-transparency-tracker](https://jobsdato.com/data/eu-pay-transparency-tracker)
 
 ## Key Findings
 
-- **Wide cross-country spread:** **Lithuania** leads at **69.3% (64.0 to 74.0)** (n = 322), while **Sweden** is lowest at **4.7% (4.0 to 5.6)** (n = 2,668).
-- **Immediate jump after Spain's national decree (19 Nov 2026):** Among the same **419** panel employers posting before and after Royal Decree-law 39/2026, pay disclosure jumped **+7.4 points** (from **10.4%** to **17.8%**, 95% interval +5.8 to +9.0), backed by visible employer-level switches in our 19 to 29 Nov spot check (BBVA: 0 of 11 to 15 of 17; Thales: 0 of 9 to 11 of 17; ABB: 1 of 41 to 10 of 18).
-- **Pay ranges dominate, and spreads are wide:** Across the EU-27, **70.3%** of ads stating pay give a range rather than a single figure; the median range spans **42.0%** from lower bound to upper bound, and **44.3%** of ranges are at least 50% wide.
-- **Stock of currently open ads:** Of **52,242** EU-27 employer-board ads open at build time, **17.0% (16.7 to 17.3)** state pay under frozen parser v1.
-- **Employer mix disclosure:** The fixed panel covers **2,667** EU-27 employers (largest NACE Rev. 2 sections: Information and communication **35.8%**, Manufacturing **21.4%**).
+- **Wide cross-country spread:** **Lithuania** leads at **68.6% (63.1 to 73.6)** (n = 296), while **Sweden** is lowest at **5.0% (4.2 to 6.0)** (n = 2,175).
+- **Immediate jump after Spain's national decree (19 Nov 2026):** Among the same **451** panel employers posting before and after Royal Decree-law 39/2026, pay disclosure jumped **+8.2 points** (from **10.4%** to **18.6%**, 95% interval +6.7 to +9.7), backed by visible employer-level switches in our 19 to 29 Nov spot check (BBVA: 0 of 11 to 15 of 17; Thales: 0 of 9 to 11 of 17; ABB: 1 of 41 to 10 of 18).
+- **Pay ranges dominate, and spreads are wide:** Across the EU-27, **71.0%** of ads stating pay give a range rather than a single figure; the median range spans **39.0%** from lower bound to upper bound, and **42.4%** of ranges are at least 50% wide.
+- **Stock of currently open ads:** Of **52,976** EU-27 employer-board ads open at build time, **17.3% (17.0 to 17.6)** state pay under frozen parser v1.
+- **Employer mix disclosure:** The fixed panel covers **2,657** EU-27 employers (largest NACE Rev. 2 sections: Information and communication **36.6%**, Manufacturing **22.3%**).
 
 ## Charts
 
@@ -34,55 +34,55 @@ Interactive versions for every EU-27 country are available at [jobsdato.com/data
 
 Interactive Spain view: [https://jobsdato.com/data/eu-pay-transparency-tracker?country=spain](https://jobsdato.com/data/eu-pay-transparency-tracker?country=spain)
 
-## EU-27 Country Breakdown (2026-W46 to 2026-W49)
+## EU-27 Country Breakdown (2026-W47 to 2026-W50)
 
-New job ads from fixed employer panel P1 pooled across the four complete weeks `2026-W46 to 2026-W49`, sorted by share stating pay. Intervals are 95% Wilson confidence intervals. Cells with fewer than 100 ads are suppressed; range shares require at least 30 ads with pay and median widths require at least 20 valid ranges.
+New job ads from fixed employer panel P1 pooled across the four complete weeks `2026-W47 to 2026-W50`, sorted by share stating pay. Intervals are 95% Wilson confidence intervals. Cells with fewer than 100 ads are suppressed; range shares require at least 30 ads with pay and median widths require at least 20 valid ranges.
 
 | Country | New ads | State pay (95% CI) | Ranges (% of pay ads) | Median range width | National law status |
 |---|---:|---:|---:|---:|---|
-| **EU-27 (All)** | **53,323** | **17.3% (17.0 to 17.6)** | **70.3%** | **42.0%** | **8 of 27 in force** |
-| [Lithuania](https://jobsdato.com/data/eu-pay-transparency-tracker?country=lithuania) | 322 | 69.3% (64.0 to 74.0) | 74.9% | 33.3% | In force (7 Jun 2026) |
-| [Slovakia](https://jobsdato.com/data/eu-pay-transparency-tracker?country=slovakia) | 260 | 63.5% (57.5 to 69.1) | 33.9% | 50.0% | In force (7 Jun 2026) |
-| [Slovenia](https://jobsdato.com/data/eu-pay-transparency-tracker?country=slovenia) | 234 | 48.3% (42.0 to 54.7) | 92.9% | 50.0% | No bill found |
-| [Latvia](https://jobsdato.com/data/eu-pay-transparency-tracker?country=latvia) | 152 | 47.4% (39.6 to 55.3) | 45.8% | 38.5% | Bill or draft |
-| [Italy](https://jobsdato.com/data/eu-pay-transparency-tracker?country=italy) | 3,554 | 45.4% (43.7 to 47.0) | 73.9% | 33.8% | In force (7 Jun 2026) |
-| [Austria](https://jobsdato.com/data/eu-pay-transparency-tracker?country=austria) | 1,002 | 45.0% (42.0 to 48.1) | 22.4% | 57.1% | No Directive bill (older national rule) |
-| [Greece](https://jobsdato.com/data/eu-pay-transparency-tracker?country=greece) | 535 | 30.3% (26.5 to 34.3) | 74.1% | 50.1% | In force (1 Nov 2026) |
-| [Ireland](https://jobsdato.com/data/eu-pay-transparency-tracker?country=ireland) | 3,578 | 24.2% (22.8 to 25.6) | 75.0% | 50.0% | No bill found |
-| [Poland](https://jobsdato.com/data/eu-pay-transparency-tracker?country=poland) | 3,938 | 23.2% (21.9 to 24.5) | 88.0% | 50.0% | In force (24 Dec 2025) |
-| [Netherlands](https://jobsdato.com/data/eu-pay-transparency-tracker?country=netherlands) | 4,744 | 19.6% (18.5 to 20.8) | 68.5% | 40.1% | Bill (1 Jul 2027 proposed) |
-| [Estonia](https://jobsdato.com/data/eu-pay-transparency-tracker?country=estonia) | 226 | 19.5% (14.8 to 25.1) | 81.8% | 29.6% | In force (13 Jul 2026) |
-| [Malta](https://jobsdato.com/data/eu-pay-transparency-tracker?country=malta) | 198 | 17.7% (13.0 to 23.6) | 71.4% | 40.0% | In force (5 Jun 2026) |
-| [Belgium](https://jobsdato.com/data/eu-pay-transparency-tracker?country=belgium) | 1,431 | 16.3% (14.5 to 18.3) | 66.5% | 50.0% | No bill found |
-| [Finland](https://jobsdato.com/data/eu-pay-transparency-tracker?country=finland) | 1,196 | 16.1% (14.2 to 18.3) | 72.5% | 19.1% | Adopted (1 Jan 2027 intended) |
-| [Czechia](https://jobsdato.com/data/eu-pay-transparency-tracker?country=czechia) | 1,082 | 14.8% (12.8 to 17.0) | 70.0% | 50.0% | Bill (1 Jan 2027 proposed) |
-| [Spain](https://jobsdato.com/data/eu-pay-transparency-tracker?country=spain) | 6,282 | 14.7% (13.9 to 15.6) | 72.0% | 50.0% | In force (19 Nov 2026) |
-| [Portugal](https://jobsdato.com/data/eu-pay-transparency-tracker?country=portugal) | 1,781 | 10.9% (9.6 to 12.5) | 81.0% | 42.9% | Bill or draft |
-| [Germany](https://jobsdato.com/data/eu-pay-transparency-tracker?country=germany) | 10,378 | 10.8% (10.3 to 11.5) | 64.5% | 49.9% | No bill found |
-| [Bulgaria](https://jobsdato.com/data/eu-pay-transparency-tracker?country=bulgaria) | 753 | 10.5% (8.5 to 12.9) | 87.3% | 37.5% | Bill or draft |
-| [Croatia](https://jobsdato.com/data/eu-pay-transparency-tracker?country=croatia) | 270 | 10.0% (7.0 to 14.2) | n/a | 38.5% | Bill or draft |
-| [Hungary](https://jobsdato.com/data/eu-pay-transparency-tracker?country=hungary) | 1,050 | 10.0% (8.3 to 12.0) | 73.3% | 50.0% | No bill found |
-| [France](https://jobsdato.com/data/eu-pay-transparency-tracker?country=france) | 8,944 | 9.6% (9.1 to 10.3) | 77.9% | 33.3% | Bill or draft |
-| [Romania](https://jobsdato.com/data/eu-pay-transparency-tracker?country=romania) | 1,369 | 9.3% (7.9 to 10.9) | 74.8% | 45.0% | Bill or draft |
-| [Luxembourg](https://jobsdato.com/data/eu-pay-transparency-tracker?country=luxembourg) | 340 | 8.5% (6.0 to 12.0) | n/a | 34.8% | No bill found |
-| [Cyprus](https://jobsdato.com/data/eu-pay-transparency-tracker?country=cyprus) | 151 | 7.9% (4.6 to 13.4) | n/a | n/a | Bill or draft |
-| [Denmark](https://jobsdato.com/data/eu-pay-transparency-tracker?country=denmark) | 1,162 | 6.1% (4.9 to 7.6) | 84.5% | 31.3% | Bill (1 Mar 2027 proposed) |
-| [Sweden](https://jobsdato.com/data/eu-pay-transparency-tracker?country=sweden) | 2,668 | 4.7% (4.0 to 5.6) | 77.8% | 31.9% | Bill or draft |
+| **EU-27 (All)** | **49,893** | **17.4% (17.1 to 17.7)** | **71.0%** | **39.0%** | **8 of 27 in force** |
+| [Lithuania](https://jobsdato.com/data/eu-pay-transparency-tracker?country=lithuania) | 296 | 68.6% (63.1 to 73.6) | 77.3% | 33.3% | In force (7 Jun 2026) |
+| [Slovakia](https://jobsdato.com/data/eu-pay-transparency-tracker?country=slovakia) | 222 | 63.5% (57.0 to 69.6) | 36.9% | 50.0% | In force (7 Jun 2026) |
+| [Austria](https://jobsdato.com/data/eu-pay-transparency-tracker?country=austria) | 860 | 46.3% (43.0 to 49.6) | 25.6% | 50.0% | No Directive bill (older national rule) |
+| [Latvia](https://jobsdato.com/data/eu-pay-transparency-tracker?country=latvia) | 136 | 45.6% (37.5 to 54.0) | 46.8% | 38.5% | Bill or draft |
+| [Italy](https://jobsdato.com/data/eu-pay-transparency-tracker?country=italy) | 3,068 | 42.0% (40.3 to 43.8) | 73.4% | 33.3% | In force (7 Jun 2026) |
+| [Slovenia](https://jobsdato.com/data/eu-pay-transparency-tracker?country=slovenia) | 195 | 41.5% (34.9 to 48.6) | 92.6% | 50.0% | No bill found |
+| [Greece](https://jobsdato.com/data/eu-pay-transparency-tracker?country=greece) | 480 | 29.6% (25.7 to 33.8) | 73.9% | 50.0% | In force (1 Nov 2026) |
+| [Ireland](https://jobsdato.com/data/eu-pay-transparency-tracker?country=ireland) | 3,403 | 24.9% (23.4 to 26.3) | 75.5% | 50.0% | No bill found |
+| [Poland](https://jobsdato.com/data/eu-pay-transparency-tracker?country=poland) | 3,941 | 22.8% (21.5 to 24.1) | 87.8% | 50.0% | In force (24 Dec 2025) |
+| [Netherlands](https://jobsdato.com/data/eu-pay-transparency-tracker?country=netherlands) | 4,504 | 19.7% (18.5 to 20.9) | 69.6% | 40.0% | Bill (1 Jul 2027 proposed) |
+| [Estonia](https://jobsdato.com/data/eu-pay-transparency-tracker?country=estonia) | 195 | 18.5% (13.6 to 24.5) | 72.2% | 23.6% | In force (13 Jul 2026) |
+| [Spain](https://jobsdato.com/data/eu-pay-transparency-tracker?country=spain) | 5,681 | 17.1% (16.2 to 18.1) | 72.3% | 50.0% | In force (19 Nov 2026) |
+| [Belgium](https://jobsdato.com/data/eu-pay-transparency-tracker?country=belgium) | 1,431 | 16.8% (14.9 to 18.8) | 63.8% | 40.7% | No bill found |
+| [Czechia](https://jobsdato.com/data/eu-pay-transparency-tracker?country=czechia) | 1,017 | 15.6% (13.5 to 18.0) | 67.9% | 50.0% | Bill (1 Jan 2027 proposed) |
+| [Malta](https://jobsdato.com/data/eu-pay-transparency-tracker?country=malta) | 181 | 15.5% (10.9 to 21.4) | n/a | n/a | In force (5 Jun 2026) |
+| [Finland](https://jobsdato.com/data/eu-pay-transparency-tracker?country=finland) | 1,305 | 15.1% (13.3 to 17.1) | 69.5% | 16.7% | Adopted (1 Jan 2027 intended) |
+| [Portugal](https://jobsdato.com/data/eu-pay-transparency-tracker?country=portugal) | 1,594 | 12.9% (11.4 to 14.7) | 84.0% | 37.5% | Bill or draft |
+| [Bulgaria](https://jobsdato.com/data/eu-pay-transparency-tracker?country=bulgaria) | 710 | 10.8% (8.8 to 13.3) | 84.4% | 37.5% | Bill or draft |
+| [Croatia](https://jobsdato.com/data/eu-pay-transparency-tracker?country=croatia) | 268 | 10.8% (7.6 to 15.1) | n/a | 34.8% | Bill or draft |
+| [Germany](https://jobsdato.com/data/eu-pay-transparency-tracker?country=germany) | 9,910 | 10.6% (10.0 to 11.3) | 67.6% | 49.9% | No bill found |
+| [France](https://jobsdato.com/data/eu-pay-transparency-tracker?country=france) | 8,481 | 10.2% (9.6 to 10.8) | 80.0% | 33.3% | Bill or draft |
+| [Hungary](https://jobsdato.com/data/eu-pay-transparency-tracker?country=hungary) | 967 | 10.0% (8.3 to 12.1) | 62.9% | 50.0% | No bill found |
+| [Romania](https://jobsdato.com/data/eu-pay-transparency-tracker?country=romania) | 1,282 | 9.3% (7.8 to 11.0) | 73.9% | 43.6% | Bill or draft |
+| [Luxembourg](https://jobsdato.com/data/eu-pay-transparency-tracker?country=luxembourg) | 332 | 8.4% (5.9 to 11.9) | n/a | n/a | No bill found |
+| [Denmark](https://jobsdato.com/data/eu-pay-transparency-tracker?country=denmark) | 1,085 | 7.0% (5.6 to 8.7) | 82.9% | 34.8% | Bill (1 Mar 2027 proposed) |
+| [Cyprus](https://jobsdato.com/data/eu-pay-transparency-tracker?country=cyprus) | 155 | 5.2% (2.6 to 9.9) | n/a | n/a | Bill or draft |
+| [Sweden](https://jobsdato.com/data/eu-pay-transparency-tracker?country=sweden) | 2,175 | 5.0% (4.2 to 6.0) | 72.5% | 33.3% | Bill or draft |
 
 ## Before and After National Law
 
 ### Spain: law in force 19 Nov 2026
 
-Comparing new ads from the same **419** panel employers that posted in Spain both before (2 Nov 2026 to 18 Nov 2026) and after (19 Nov 2026 to 6 Dec 2026) Royal Decree-law 39/2026 took effect, the share stating pay rose from **10.4%** to **17.8%** (**+7.4 percentage points**, 95% interval +5.8 to +9.0). The range share among ads stating pay dropped from **80.6%** to **70.0%**, reflecting the decree's text requiring initial pay.
+Comparing new ads from the same **451** panel employers that posted in Spain both before (2 Nov 2026 to 18 Nov 2026) and after (19 Nov 2026 to 13 Dec 2026) Royal Decree-law 39/2026 took effect, the share stating pay rose from **10.4%** to **18.6%** (**+8.2 percentage points**, 95% interval +6.7 to +9.7). The range share among ads stating pay dropped from **80.2%** to **71.1%**, reflecting the decree's text requiring initial pay.
 
 Employer-level spot checks in the initial 10-day post-decree window (2 to 18 Nov vs 19 to 29 Nov 2026) confirmed real compliance changes rather than a parser or mix artefact (**BBVA** moved from 0 of 11 ads stating pay to 15 of 17; **Thales** moved from 0 of 9 to 11 of 17 using "Initial Gross Annual Base Salary"; and **ABB** moved from 1 of 41 to 10 of 18).
 
 | Cohort | Window | New ads | State pay (95% CI) | Ranges (% of pay ads) | Median range width |
 |---|---|---:|---:|---:|---:|
-| Before (same employers) | 2 Nov 2026 to 18 Nov 2026 | 3,330 | 10.4% (9.4 to 11.5) | 80.6% | 50.0% |
-| After (same employers) | 19 Nov 2026 to 6 Dec 2026 | 3,617 | 17.8% (16.6 to 19.1) | 70.0% | 50.0% |
+| Before (same employers) | 2 Nov 2026 to 18 Nov 2026 | 3,435 | 10.4% (9.4 to 11.5) | 80.2% | 50.0% |
+| After (same employers) | 19 Nov 2026 to 13 Dec 2026 | 4,563 | 18.6% (17.5 to 19.7) | 71.1% | 50.0% |
 | Before (all P1 boards) | 2 Nov 2026 to 18 Nov 2026 | 3,748 | 10.6% (9.7 to 11.6) | 79.9% | 50.0% |
-| After (all P1 boards) | 19 Nov 2026 to 6 Dec 2026 | 4,236 | 16.8% (15.7 to 18.0) | 70.9% | 50.0% |
+| After (all P1 boards) | 19 Nov 2026 to 13 Dec 2026 | 5,294 | 17.7% (16.7 to 18.7) | 72.1% | 50.0% |
 
 ### Greece: law in force 1 Nov 2026 (indicative only)
 
@@ -148,7 +148,7 @@ This dataset and charts are published under **[Creative Commons Attribution 4.0 
 Plain text:
 
 ```text
-RoleFinder (jobsdato.com). EU Pay Transparency Tracker: Pay in New EU-27 Job Ads by Week (Method v1, build 2026-W50). Available at: https://jobsdato.com/data/eu-pay-transparency-tracker (CC BY 4.0).
+RoleFinder (jobsdato.com). EU Pay Transparency Tracker: Pay in New EU-27 Job Ads by Week (Method v1, build 2026-W51). Available at: https://jobsdato.com/data/eu-pay-transparency-tracker (CC BY 4.0).
 ```
 
 BibTeX:
@@ -158,7 +158,7 @@ BibTeX:
   author       = {{RoleFinder (jobsdato.com)}},
   title        = {{EU Pay Transparency Tracker: Pay in New EU-27 Job Ads by Week}},
   year         = {2026},
-  version      = {v1 (2026-W50)},
+  version      = {v1 (2026-W51)},
   url          = {https://jobsdato.com/data/eu-pay-transparency-tracker},
   license      = {CC-BY-4.0}
 }
